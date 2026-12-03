@@ -1,8 +1,12 @@
- # RA5-Viaje
- P5.1
-Fase 1:el Correu
-1:Fes un llistat de sis eines de google amb propòsit public
-# Eines de Google per al viatge
+# RA5-Viaje
+
+P5.1
+
+## Fase 1: el correu
+
+### 1. Fes un llistat de sis eines de Google amb propòsit públic
+
+#### Eines de Google per al viatge
 
 | Eines de Google | Propòsit | Utilitat per al viatge |
 |---|---|---|
@@ -13,37 +17,29 @@ Fase 1:el Correu
 | Google Calendar | Organitzar horaris i activitats. | Crear un calendari per als set dies. |
 | Google Drive | Guardar i compartir documents. | Desar reserves, bitllets i informació del viatge. |
 
+### 2. Diferència entre IMAP i POP3
 
-2. Diferència entre IMAP i POP3
-IMAP i POP3:IMAP manté els correus sincronitzats al servidor i permet consultar-los des de diferents dispositius, mentre que POP3 descarrega els correus al dispositiu i habitualment no sincronitza els canvis entre dispositius.
+IMAP manté els correus sincronitzats al servidor i permet consultar-los des de diferents dispositius, mentre que POP3 descarrega els correus al dispositiu i habitualment no sincronitza els canvis entre dispositius.
 
+### 3. Crear l'etiqueta «institut» de color verd
 
-3. Crear l'etiqueta «institut» de color verd
-   
-<img width="600" height="332" alt="Captura de pantalla de 2026-12-03 13-28-05" src="https://github.com/user-attachments/assets/451dbf5b-8a48-47d4-8616-2fa14ebfec6d" />
+![Etiqueta institut](images/fase1-3-etiqueta-institut.png)
 
+### 4. Crea els cinc filtres: «puig» a «institut», «publicitat» a «promocions» sense passar per l'entrada, i dos professors com a importants
 
+![Filtres](images/fase1-4-filtres.png)
 
-4. Crea els cinc filtres: «puig» a «institut», «publicitat» a «promocions» sense passar per l'entrada, i dos professors com a importants.
+### 5. Activa la resposta automàtica de vacances amb «Estic de vacances!»
 
-<img width="604" height="337" alt="Captura de pantalla de 2026-12-03 13-28-36" src="https://github.com/user-attachments/assets/9cc3b31d-df4b-4a13-8927-04fb9738fc9c" />
+![Resposta automàtica de vacances](images/fase1-5-resposta-vacances.png)
 
+## Fase 2
 
+### 1. Mira si l'accés IMAP és actiu i fes una taula amb els paràmetres de cada servei
 
-5. Activa la resposta automàtica de vacances amb «Estic de vacances!».
+![Accés IMAP](images/fase2-1-imap.png)
 
-  <img width="597" height="342" alt="Captura de pantalla de 2026-12-03 13-31-52" src="https://github.com/user-attachments/assets/20054359-efc3-4878-a729-4cc24dbd6013" />
-
-
-
-Fase 2
-1. Mira si l'accés IMAP és actiu i fes una taula amb els paràmetres de cada servei.
-IMAP
-
-<img width="607" height="345" alt="Captura de pantalla de 2026-12-03 13-44-39" src="https://github.com/user-attachments/assets/c473d0d8-8122-4a12-91b8-ef388ce6e1c1" />
-
-
-# Configuració de correu (Gmail)
+#### Configuració de correu (Gmail)
 
 | Paràmetre | IMAP (recepció) | SMTP (enviament) |
 |---|---|---|
@@ -53,24 +49,21 @@ IMAP
 | Estat | Activat | Servei d'enviament |
 | Funció | Rebre i sincronitzar correus | Enviar correus |
 
+### 2. Obre dues sessions i envia un missatge d'un compte a l'altre. Ha d'arribar amb l'etiqueta que toca
 
-2:Obre dues sessions i envia un missatge d'un compte a l'altre. Ha d'arribar amb l'etiqueta que toca.
+Enviat el correu:
 
-Enviat el correu
+![Correu enviat](images/fase2-2-correu-enviat.png)
 
-<img width="606" height="339" alt="Captura de pantalla de 2026-12-03 13-47-02" src="https://github.com/user-attachments/assets/3326d832-653b-4d8a-ac2e-3b50c4db246e" />
+El correu que li ha arribat:
 
+![Correu rebut](images/fase2-2-correu-rebut.png)
 
-El correu que li ha arribat
+### 3. Respon-hi i comprova que la resposta torna
 
-<img width="601" height="331" alt="Captura de pantalla de 2026-12-03 13-48-24" src="https://github.com/user-attachments/assets/7f43e692-6f96-4ce9-aa64-3e12a9e77ec2" />
+El meu company ha respongut:
 
-
-3:«Respon-hi i comprova que la resposta torna.»
-El meu company ha respongut
-
-<img width="603" height="341" alt="Captura de pantalla de 2026-12-03 13-49-28" src="https://github.com/user-attachments/assets/5b757ed5-a6bd-43e5-9b52-73bbcdba9830" />
-
+![Resposta del company](images/fase2-3-resposta.png)
 
 ### 4. Obre l'original d'un missatge i explica què diuen SPF, DKIM i DMARC
 
