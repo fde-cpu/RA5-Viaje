@@ -40,6 +40,8 @@ Fase 2
 1. Mira si l'accés IMAP és actiu i fes una taula amb els paràmetres de cada servei.
 IMAP
 
+<img width="607" height="345" alt="Captura de pantalla de 2026-12-03 13-44-39" src="https://github.com/user-attachments/assets/c473d0d8-8122-4a12-91b8-ef388ce6e1c1" />
+
 
 # Configuració de correu (Gmail)
 
@@ -56,10 +58,19 @@ IMAP
 
 Enviat el correu
 
+<img width="606" height="339" alt="Captura de pantalla de 2026-12-03 13-47-02" src="https://github.com/user-attachments/assets/3326d832-653b-4d8a-ac2e-3b50c4db246e" />
+
+
 El correu que li ha arribat
+
+<img width="601" height="331" alt="Captura de pantalla de 2026-12-03 13-48-24" src="https://github.com/user-attachments/assets/7f43e692-6f96-4ce9-aa64-3e12a9e77ec2" />
+
 
 3:«Respon-hi i comprova que la resposta torna.»
 El meu company ha respongut
+
+<img width="603" height="341" alt="Captura de pantalla de 2026-12-03 13-49-28" src="https://github.com/user-attachments/assets/5b757ed5-a6bd-43e5-9b52-73bbcdba9830" />
+
 
 ### 4. Obre l'original d'un missatge i explica què diuen SPF, DKIM i DMARC
 
