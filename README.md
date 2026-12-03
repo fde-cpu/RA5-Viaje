@@ -2,34 +2,16 @@
  P5.1
 Fase 1:el Correu
 1:Fes un llistat de sis eines de google amb propòsit public
+# Eines de Google per al viatge
 
-Eines de Google
-Propòsit
-Utilitat per el viatge
-Google Maps
-Localitzar llocs i planificar rutes.
-Trobar monuments, restaurants i transports
-Google flights
-Comparar vols i preus.
-Buscar els vols d'anada i tornada.
-Google Hotels
-Comparar allotjaments.
-Trobar hotels segons el pressupost.
-Google Translate
-Traduir idiomes.
-Comunicar-se i entendre menús i cartells.
-Google Calendar
-Organitzar horaris i activitats.
-Crear un calendari per als set dies.
-Google Drive
-Guardar i compartir documents.
-Desar reserves, bitllets i informació del viatge.
-
-
-
-
-
-
+| Eines de Google | Propòsit | Utilitat per al viatge |
+|---|---|---|
+| Google Maps | Localitzar llocs i planificar rutes. | Trobar monuments, restaurants i transports |
+| Google Flights | Comparar vols i preus. | Buscar els vols d'anada i tornada. |
+| Google Hotels | Comparar allotjaments. | Trobar hotels segons el pressupost. |
+| Google Translate | Traduir idiomes. | Comunicar-se i entendre menús i cartells. |
+| Google Calendar | Organitzar horaris i activitats. | Crear un calendari per als set dies. |
+| Google Drive | Guardar i compartir documents. | Desar reserves, bitllets i informació del viatge. |
 
 
 2. Diferència entre IMAP i POP3
@@ -59,24 +41,15 @@ Fase 2
 IMAP
 
 
-Paràmetre
-IMAP (recepció)
-SMTP (enviament)
-Servidor
-imap.gmail.com
-smtp.gmail.com
-Port
-993
-465 o 587
-Seguretat
-SSL/TLS
-SSL/TLS (465) o STARTTLS (587)
-Estat
-Activat
-Servei d'enviament
-Funció
-Rebre i sincronitzar correus
-Enviar correus
+# Configuració de correu (Gmail)
+
+| Paràmetre | IMAP (recepció) | SMTP (enviament) |
+|---|---|---|
+| Servidor | imap.gmail.com | smtp.gmail.com |
+| Port | 993 | 465 o 587 |
+| Seguretat | SSL/TLS | SSL/TLS (465) o STARTTLS (587) |
+| Estat | Activat | Servei d'enviament |
+| Funció | Rebre i sincronitzar correus | Enviar correus |
 
 
 2:Obre dues sessions i envia un missatge d'un compte a l'altre. Ha d'arribar amb l'etiqueta que toca.
