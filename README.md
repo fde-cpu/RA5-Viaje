@@ -35,15 +35,23 @@ Desar reserves, bitllets i informació del viatge.
 2. Diferència entre IMAP i POP3
 IMAP i POP3:IMAP manté els correus sincronitzats al servidor i permet consultar-los des de diferents dispositius, mentre que POP3 descarrega els correus al dispositiu i habitualment no sincronitza els canvis entre dispositius.
 
+
 3. Crear l'etiqueta «institut» de color verd
-
-
+   
+<img width="600" height="332" alt="Captura de pantalla de 2026-12-03 13-28-05" src="https://github.com/user-attachments/assets/451dbf5b-8a48-47d4-8616-2fa14ebfec6d" />
 
 
 
 4. Crea els cinc filtres: «puig» a «institut», «publicitat» a «promocions» sense passar per l'entrada, i dos professors com a importants.
 
+<img width="604" height="337" alt="Captura de pantalla de 2026-12-03 13-28-36" src="https://github.com/user-attachments/assets/9cc3b31d-df4b-4a13-8927-04fb9738fc9c" />
+
+
+
 5. Activa la resposta automàtica de vacances amb «Estic de vacances!».
+
+  <img width="597" height="342" alt="Captura de pantalla de 2026-12-03 13-31-52" src="https://github.com/user-attachments/assets/20054359-efc3-4878-a729-4cc24dbd6013" />
+
 
 
 Fase 2
