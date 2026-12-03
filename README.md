@@ -367,3 +367,11 @@ Prova 9: permisos.
 Prova 10: ruta.
 
 ![Prova 10](images/fase4-3-10-ruta.jpg)
+
+---
+
+## Per pujar nota: itinerari en HTML a GitHub Pages
+
+He fet una pàgina web amb l'itinerari del viatge, publicada amb GitHub Pages: ruta dia a dia, mapa, activitats, captures del calendari i reserves.
+
+### [Obrir la pàgina del viatge a Itàlia](https://fde-cpu.github.io/RA5-Viaje/viatge.html)

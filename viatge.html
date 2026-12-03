@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viatge a Itàlia · 7 dies</title>
+  <style>
+    :root {
+      --verd: #1f7a4d;
+      --vermell: #b3261e;
+      --fons: #faf8f5;
+      --text: #222;
+      --gris: #666;
+      --vora: #e3ddd5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--fons);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, var(--verd) 0 33%, #fff 33% 66%, var(--vermell) 66%);
+      padding: 6px 0 0;
+    }
+    .capcalera {
+      background: #fff;
+      text-align: center;
+      padding: 40px 20px 32px;
+      border-bottom: 1px solid var(--vora);
+    }
+    h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    .subtitol { color: var(--gris); margin: 0; }
+    main { max-width: 1000px; margin: 0 auto; padding: 24px 20px 60px; }
+    h2 {
+      margin-top: 48px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--verd);
+    }
+    .resum {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .dada {
+      background: #fff;
+      border: 1px solid var(--vora);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+    }
+    .dada strong { display: block; font-size: 1.4rem; color: var(--verd); }
+    .dada span { color: var(--gris); font-size: 0.95rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid var(--vora);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--vora); }
+    th { background: #f1ede7; }
+    tr:last-child td { border-bottom: none; }
+    .dies { display: grid; gap: 20px; }
+    .dia {
+      background: #fff;
+      border: 1px solid var(--vora);
+      border-radius: 10px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+    }
+    .dia .info { padding: 18px 20px; }
+    .dia .num {
+      display: inline-block;
+      background: var(--verd);
+      color: #fff;
+      border-radius: 999px;
+      padding: 2px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .dia h3 { margin: 10px 0 4px; }
+    .dia .data { color: var(--gris); margin: 0 0 10px; }
+    .dia img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    figure { margin: 0; }
+    figure img { width: 100%; border-radius: 10px; border: 1px solid var(--vora); }
+    figcaption { color: var(--gris); font-size: 0.9rem; margin-top: 6px; }
+    a { color: var(--verd); }
+    footer { text-align: center; color: var(--gris); font-size: 0.9rem; padding: 24px; }
+    @media (max-width: 700px) {
+      .dia { grid-template-columns: 1fr; }
+      h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="capcalera">
+      <h1>Viatge a Itàlia · 7 dies</h1>
+      <p class="subtitol">Barcelona → Gènova → Pisa → Florència → Roma → Barcelona · del 20 al 26 de desembre de 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="resum">
+      <div class="dada"><strong>7 dies</strong><span>del 20 al 26/12/2026</span></div>
+      <div class="dada"><strong>4 ciutats</strong><span>Gènova, Pisa, Florència i Roma</span></div>
+      <div class="dada"><strong>1.500 €</strong><span>pressupost màxim</span></div>
+      <div class="dada"><strong>Anada i tornada</strong><span>sortida i arribada a Barcelona</span></div>
+    </div>
+
+    <h2>Itinerari</h2>
+    <table>
+      <thead>
+        <tr><th>Dia</th><th>Data</th><th>Ruta</th><th>On es dorm</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Dg. 20/12</td><td>Barcelona → Gènova</td><td>Gènova</td></tr>
+        <tr><td>2</td><td>Dl. 21/12</td><td>Visitar Gènova</td><td>Gènova</td></tr>
+        <tr><td>3</td><td>Dt. 22/12</td><td>Gènova → Pisa</td><td>Pisa</td></tr>
+        <tr><td>4</td><td>Dc. 23/12</td><td>Pisa → Florència</td><td>Florència</td></tr>
+        <tr><td>5</td><td>Dj. 24/12</td><td>Visitar Florència</td><td>Florència</td></tr>
+        <tr><td>6</td><td>Dv. 25/12</td><td>Florència → Roma</td><td>Roma</td></tr>
+        <tr><td>7</td><td>Ds. 26/12</td><td>Roma → Barcelona</td><td>Casa</td></tr>
+      </tbody>
+    </table>
+
+    <h2>La ruta</h2>
+    <figure>
+      <img src="images/fase4-3-10-ruta.jpg" alt="Mapa de la ruta de Barcelona a Itàlia a Google My Maps">
+      <figcaption>Ruta a Google My Maps. <a href="https://www.google.com/maps/d/u/0/edit?hl=ca&amp;mid=14dTbzp4JtJU1VpnOPKkDdDhTF3OW-KY&amp;ll=42.58455675548532%2C4.374485464343962&amp;z=7">Obrir el mapa</a></figcaption>
+    </figure>
+
+    <h2>Dia a dia</h2>
+    <div class="dies">
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 1</span>
+          <h3>Barcelona → Gènova</h3>
+          <p class="data">Diumenge, 20 de desembre · Gènova</p>
+          <p>Arribada a Gènova, visitar el port i passejar pel centre històric.</p>
+        </div>
+        <img src="images/fase3-dia1.png" alt="Esdeveniment del dia 1 al calendari">
+      </article>
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 2</span>
+          <h3>Visitar Gènova</h3>
+          <p class="data">Dilluns, 21 de desembre · Gènova</p>
+          <p>L'Aquari de Gènova, la Piazza De Ferrari i el Palau Ducal.</p>
+        </div>
+        <img src="images/fase3-dia2.png" alt="Esdeveniment del dia 2 al calendari">
+      </article>
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 3</span>
+          <h3>Gènova → Pisa</h3>
+          <p class="data">Dimarts, 22 de desembre · Pisa</p>
+          <p>La Torre de Pisa i la Piazza dei Miracoli.</p>
+        </div>
+        <img src="images/fase3-dia3.png" alt="Esdeveniment del dia 3 al calendari">
+      </article>
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 4</span>
+          <h3>Pisa → Florència</h3>
+          <p class="data">Dimecres, 23 de desembre · Florència</p>
+          <p>El Duomo i passejar pel centre.</p>
+        </div>
+        <img src="images/fase3-dia4.png" alt="Esdeveniment del dia 4 al calendari">
+      </article>
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 5</span>
+          <h3>Visitar Florència</h3>
+          <p class="data">Dijous, 24 de desembre · Florència</p>
+          <p>La Galeria dels Uffizi, el Ponte Vecchio i la Piazza della Signoria.</p>
+        </div>
+        <img src="images/fase3-dia5.png" alt="Esdeveniment del dia 5 al calendari">
+      </article>
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 6</span>
+          <h3>Florència → Roma</h3>
+          <p class="data">Divendres, 25 de desembre · Roma</p>
+          <p>La Fontana di Trevi i la Piazza Navona.</p>
+        </div>
+        <img src="images/fase3-dia6.png" alt="Esdeveniment del dia 6 al calendari">
+      </article>
+      <article class="dia">
+        <div class="info">
+          <span class="num">Dia 7</span>
+          <h3>Roma → Barcelona</h3>
+          <p class="data">Dissabte, 26 de desembre · Barcelona</p>
+          <p>Tornada a Barcelona i final del viatge.</p>
+        </div>
+        <img src="images/fase3-dia7.png" alt="Esdeveniment del dia 7 al calendari">
+      </article>
+    </div>
+
+    <h2>Reserves</h2>
+    <table>
+      <thead>
+        <tr><th>Tasca</th><th>Data límit</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Reserva allotjament (nits 1-3)</td><td>08/12/2026</td></tr>
+        <tr><td>Reserva allotjament (nits 4-7)</td><td>08/12/2026</td></tr>
+        <tr><td>Reserva de transport (tren o cotxe)</td><td>12/12/2026</td></tr>
+        <tr><td>Reserva activitats i entrades</td><td>14/12/2026</td></tr>
+        <tr><td>Reserva vols d'anada i tornada</td><td>15/12/2026</td></tr>
+        <tr><td>Contractar l'assegurança de viatge</td><td>17/12/2026</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Pressupost</h2>
+    <p>El pressupost de transport, allotjament i menjar, amb el total i la cel·la IF que comprova que no passa de 1.500 €, és al <a href="https://docs.google.com/spreadsheets/d/14zZJxqqE7Gx1QsSuKrPXbTcshYYYlBFef14WdFK-UaY/edit?gid=0#gid=0">full de càlcul</a>.</p>
+  </main>
+
+  <footer>
+    P5.1 · El viatge amb Google · Francis Jeremi de la Cruz Sepulveda · <a href="./">Tornar al README</a>
+  </footer>
+</body>
+</html>
