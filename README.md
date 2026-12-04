@@ -8,7 +8,7 @@
 
 **Mòdul:** 0228 Aplicacions Web · RA5
 
-**Enllaços:** [Ruta a Google My Maps](https://www.google.com/maps/d/u/0/edit?hl=ca&mid=14dTbzp4JtJU1VpnOPKkDdDhTF3OW-KY&ll=42.58455675548532%2C4.374485464343962&z=7) · [Full de càlcul del pressupost](https://docs.google.com/spreadsheets/d/14zZJxqqE7Gx1QsSuKrPXbTcshYYYlBFef14WdFK-UaY/edit?gid=0#gid=0)
+**Enllaços:** [Ruta a Google My Maps]([https://www.google.com/maps/d/u/0/edit?hl=ca&mid=14dTbzp4JtJU1VpnOPKkDdDhTF3OW-KY&ll=42.58455675548532%2C4.374485464343962&z=7](https://www.google.com/maps/d/edit?mid=14dTbzp4JtJU1VpnOPKkDdDhTF3OW-KY&usp=sharing)) · [Full de càlcul del pressupost](https://docs.google.com/spreadsheets/d/14zZJxqqE7Gx1QsSuKrPXbTcshYYYlBFef14WdFK-UaY/edit?gid=0#gid=0)
 
 ---
 
